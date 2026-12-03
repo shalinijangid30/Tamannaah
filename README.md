@@ -2,6 +2,10 @@
 
 Type a TBS product code and the piece's photo, name and price appear instantly, pulled live from tamannaah.com.
 
+**Live demo:** https://shalinijangid30.github.io/Tamannaah/
+
+On GitHub Pages the dashboard, the PDF report and the WhatsApp **app/Web** links work. **Auto-send** (Send now) and opening the WhatsApp desktop app from preview panes need the local server (`python3 scripts/serve.py`), because they use API keys that must never be published.
+
 ## Run
 ```bash
 python3 scripts/serve.py
